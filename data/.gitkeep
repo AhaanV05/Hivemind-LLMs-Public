@@ -1,0 +1,2 @@
+# This directory holds local runtime data (e.g. SQLite scratch files).
+# Its contents are gitignored; this file just keeps the folder in the repo.

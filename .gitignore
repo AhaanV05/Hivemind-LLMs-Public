@@ -1,0 +1,43 @@
+# ─── Secrets (NEVER commit) ───────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ─── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# ─── Local data / databases ───────────────────────────────────────────────
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.log
+
+# ─── Editor / OS ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.idea/
+
+# ─── Local tooling / dev config (not part of the public project) ──────────
+.vscode/
+.agents/
+
+# ─── Academic / internal deliverables (kept out of the public project) ────
+Documents/
+Project Report/
+*.docx
+TECHNICAL_AUDIT.md
